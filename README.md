@@ -47,14 +47,14 @@ And a selection of platform specific packages (see below).
 
 - android-arm, android-arm64, android-x64, android-x86 (Android NDK r20b standalone toolchain, clang, API 21 / Android 5.0+)
 - darwin-x64, darwin-arm64 ([osxcross](https://github.com/tpoechtrager/osxcross) with macOS SDK 13.3, clang-16, minimum macOS 13.0)
-- linux-armv6 (Raspberry Pi Linaro gcc toolchain, `arm-linux-gnueabihf`)
+- linux-armv6 ([Bootlin](https://toolchains.bootlin.com) armv6-eabihf toolchain, gcc 9.3, glibc 2.31, as `arm-linux-gnueabihf`)
 - linux-armv7 (`crossbuild-essential-armhf`, gcc 10)
 - linux-armv7_softfp (`crossbuild-essential-armel`, gcc 10, `-mfloat-abi=softfp`)
 - linux-arm64 (`crossbuild-essential-arm64`, gcc 10)
 - linux-x64 (gcc 10)
 - linux-x86 (gcc 10 with `-m32`, gcc-multilib)
-- windows-x64 (mingw-w64 x86_64, gcc 10)
-- windows-x86 (mingw-w64 i686, gcc 10)
+- windows-x64 (mingw-w64 x86_64, gcc 10, posix threads)
+- windows-x86 (mingw-w64 i686, gcc 10, posix threads)
 
 ## Building
 
